@@ -2,7 +2,9 @@
 
 [English](#english) · [Русский](#русский) · [简体中文](#简体中文)
 
-**Pearl (PRL) · V4 FP8 · Windows 10 / 11 x64**
+**Pearl (PRL) · V4 FP8 · Windows 10 / 11 x64 · Linux x64 · HiveOS**
+
+[Windows GUI](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.2.0/PrlMiner.exe) · [Windows CLI](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.2.0/PrlMiner.zip) · [Linux CLI](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.2.0/PrlMiner-linux-x64-2.2.0.tar.gz) · [HiveOS](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.2.0/prlminer-2.2.0.tar.gz) · [SHA-256](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.2.0/SHA256SUMS.txt)
 
 ## English
 
@@ -19,9 +21,9 @@ You can mix NVIDIA and Intel cards in one rig, assign a worker to each GPU in th
 
 **Developer fee — 2% of completed work.** Pool fees are separate.
 
-Kryptex is the default pool. For F2Pool, replace the wallet address with `--pool f2pool --account YOUR.POOL.ACCOUNT`, or pass a custom Stratum URL with `--pool`.
+Kryptex is the default pool. For F2Pool, replace the wallet address with `--pool f2pool --account YOUR_ACCOUNT`, or pass a custom Stratum URL with `--pool`.
 
-### Suprnova testnet benchmarks
+### Suprnova testnet benchmarks · Windows
 
 | GPU | Hashrate (TH/s) | Power (W) | Efficiency (TH/J) | % of theoretical peak | Tuning |
 |---|---:|---:|---:|---:|---|
@@ -33,14 +35,21 @@ The RTX 5090 and Arc A770 ran together for 120 seconds. The table shows median r
 
 ### Download and start
 
-Open [**Releases**](https://github.com/SebastianOttOssss/PrlMiner/releases/latest) and select the Windows x64 package.
+- **Windows GUI** · [`PrlMiner.exe`](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.2.0/PrlMiner.exe) — Run the installer, choose a payout address or create a local wallet, select your GPUs and start mining.
+- **Windows CLI** · [`PrlMiner.zip`](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.2.0/PrlMiner.zip) — Extract the ZIP and open PowerShell in the extracted folder.
+- **Linux CLI** · [`PrlMiner-linux-x64-2.2.0.tar.gz`](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.2.0/PrlMiner-linux-x64-2.2.0.tar.gz) — Extract the archive and open a terminal in the `PrlMiner` folder. [Linux guide](LINUX.md)
+- **HiveOS** · [`prlminer-2.2.0.tar.gz`](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.2.0/prlminer-2.2.0.tar.gz) — Select **Custom miner** in your Flight Sheet and use `prlminer` as the miner name. [HiveOS setup](HIVEOS.md)
 
-- **Desktop** · `PrlMiner.exe` — Choose a payout address or create a local wallet, select your GPUs and start mining. The app includes clock controls and hashrate history.
-- **Portable CLI** · `PrlMiner.zip` — Extract the ZIP and open PowerShell in the extracted folder. Replace `YOUR_PRL_ADDRESS` with your public PRL mainnet address.
+Replace `YOUR_PRL_ADDRESS` with your public PRL mainnet address.
 
 ```powershell
-.\PrlMiner.exe --list-devices
+# Windows
 .\PrlMiner.exe YOUR_PRL_ADDRESS --worker rig01
+```
+
+```bash
+# Linux
+./PrlMiner YOUR_PRL_ADDRESS --worker rig01
 ```
 
 The live dashboard opens automatically in supported terminals. Press **Tab** to switch between mining and hardware metrics, **PgUp/PgDn** to change pages and **Q** to stop. Use `--no-tui` for scrolling logs.
@@ -64,9 +73,9 @@ The live dashboard opens automatically in supported terminals. Press **Tab** to 
 
 **Комиссия разработчика — 2% от объёма выполненной работы.** Комиссия пула взимается отдельно.
 
-По умолчанию выбран пул Kryptex. Для F2Pool вместо адреса кошелька укажите `--pool f2pool --account YOUR.POOL.ACCOUNT`. Для другого пула передайте адрес Stratum через `--pool`.
+По умолчанию выбран пул Kryptex. Для F2Pool вместо адреса кошелька укажите `--pool f2pool --account YOUR_ACCOUNT`. Для другого пула передайте адрес Stratum через `--pool`.
 
-### Замеры в тестовой сети Suprnova
+### Замеры в тестовой сети Suprnova · Windows
 
 | Видеокарта | Хешрейт (TH/s) | Мощность (Вт) | Энергоэффективность (TH/J) | Доля от теоретического пика | Настройки |
 |---|---:|---:|---:|---:|---|
@@ -78,14 +87,21 @@ RTX 5090 и Arc A770 работали одновременно в течение
 
 ### Загрузка и запуск
 
-В разделе [**Releases**](https://github.com/SebastianOttOssss/PrlMiner/releases/latest) выберите пакет для Windows x64.
+- **Windows с графическим интерфейсом** · [`PrlMiner.exe`](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.2.0/PrlMiner.exe) — Запустите установщик, укажите адрес для выплат или создайте локальный кошелёк, выберите видеокарты и начните майнинг.
+- **Консольная версия для Windows** · [`PrlMiner.zip`](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.2.0/PrlMiner.zip) — Распакуйте ZIP-архив и откройте PowerShell в папке с программой.
+- **Консольная версия для Linux** · [`PrlMiner-linux-x64-2.2.0.tar.gz`](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.2.0/PrlMiner-linux-x64-2.2.0.tar.gz) — Распакуйте архив и откройте терминал в каталоге `PrlMiner`. [Руководство для Linux](LINUX.md#русский)
+- **HiveOS** · [`prlminer-2.2.0.tar.gz`](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.2.0/prlminer-2.2.0.tar.gz) — В полётном листе выберите **Custom miner** и укажите имя майнера `prlminer`. [Настройка HiveOS](HIVEOS.md#русский)
 
-- **Графическая версия** · `PrlMiner.exe` — Выберите русский язык при установке. Укажите адрес для выплат или создайте локальный кошелёк, выберите видеокарты и запустите майнинг. В приложении доступны настройка частот и история хешрейта.
-- **Консольная версия** · `PrlMiner.zip` — Распакуйте архив и откройте PowerShell в папке с программой. Замените `YOUR_PRL_ADDRESS` своим публичным адресом в основной сети PRL.
+Вместо `YOUR_PRL_ADDRESS` укажите свой публичный адрес в основной сети PRL.
 
 ```powershell
-.\PrlMiner.exe --lang ru --list-devices
-.\PrlMiner.exe --lang ru --wallet YOUR_PRL_ADDRESS --worker rig01
+# Windows
+.\PrlMiner.exe YOUR_PRL_ADDRESS --lang ru --worker rig01
+```
+
+```bash
+# Linux
+./PrlMiner YOUR_PRL_ADDRESS --lang ru --worker rig01
 ```
 
 В совместимом терминале панель открывается автоматически. **Tab** переключает статистику майнинга и параметры видеокарт, **PgUp/PgDn** меняют страницу, **Q** останавливает майнинг. Для построчного журнала добавьте `--no-tui`.
@@ -109,9 +125,9 @@ RTX 5090 и Arc A770 работали одновременно в течение
 
 **开发费为已完成工作量的 2%**。矿池费用另计。
 
-默认矿池为 Kryptex。使用 F2Pool 时，用 `--pool f2pool --account YOUR.POOL.ACCOUNT` 替换钱包地址，自定义矿池通过 `--pool` 指定 Stratum 地址。
+默认矿池为 Kryptex。使用 F2Pool 时，用 `--pool f2pool --account YOUR_ACCOUNT` 替换钱包地址，自定义矿池通过 `--pool` 指定 Stratum 地址。
 
-### Suprnova 测试网实测
+### Suprnova 测试网实测 · Windows
 
 | 显卡 | 算力 (TH/s) | 功耗 (W) | 能效 (TH/J) | 理论峰值达成率 | 调频方式 |
 |---|---:|---:|---:|---:|---|
@@ -123,14 +139,21 @@ RTX 5090 和 Arc A770 同时运行 120 秒，取预热 20 秒后的稳态中位�
 
 ### 下载与启动
 
-在 [**Releases**](https://github.com/SebastianOttOssss/PrlMiner/releases/latest) 页面选择 Windows x64 版本。
+- **Windows 图形安装版** · [`PrlMiner.exe`](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.2.0/PrlMiner.exe) — 运行安装程序，填写收款地址或创建本机钱包，选择显卡后开始挖矿。
+- **Windows 命令行版** · [`PrlMiner.zip`](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.2.0/PrlMiner.zip) — 完整解压，在程序目录打开 PowerShell。
+- **Linux 命令行版** · [`PrlMiner-linux-x64-2.2.0.tar.gz`](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.2.0/PrlMiner-linux-x64-2.2.0.tar.gz) — 解压后在 `PrlMiner` 目录打开终端。[Linux 使用说明](LINUX.md#中文)
+- **HiveOS** · [`prlminer-2.2.0.tar.gz`](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.2.0/prlminer-2.2.0.tar.gz) — 在飞行表中选择 **Custom miner**，矿工名称填 `prlminer`。[HiveOS 设置指南](HIVEOS.md#中文)
 
-- **图形安装版** · `PrlMiner.exe` — 按向导填写收款地址或创建本机钱包，选择显卡后开始挖矿。支持显卡调频和历史算力查询。
-- **命令行免安装版** · `PrlMiner.zip` — 完整解压，在程序目录打开 PowerShell，将 `YOUR_PRL_ADDRESS` 替换为自己的 PRL 主网公开地址。
+将 `YOUR_PRL_ADDRESS` 替换为自己的 PRL 主网公开地址。
 
 ```powershell
-.\PrlMiner.exe --list-devices
+# Windows
 .\PrlMiner.exe YOUR_PRL_ADDRESS --worker rig01
+```
+
+```bash
+# Linux
+./PrlMiner YOUR_PRL_ADDRESS --worker rig01
 ```
 
 兼容的终端默认显示实时面板。按 **Tab** 切换挖矿统计与硬件监控，**PgUp/PgDn** 翻页，**Q** 停止挖矿。添加 `--no-tui` 可使用滚动日志。

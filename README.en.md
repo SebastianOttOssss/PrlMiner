@@ -1,5 +1,7 @@
 # PrlMiner 2.2.0 · Windows x64
 
+[Linux CLI](LINUX.md) · [HiveOS](HIVEOS.md)
+
 **PrlMiner supports only the Pearl V4 FP8 algorithm introduced by the hard fork.** Choose a pool that serves V4 FP8 jobs.
 
 NVIDIA GeForce RTX 50 · Intel Arc A770 / A750

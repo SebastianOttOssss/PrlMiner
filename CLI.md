@@ -1,10 +1,22 @@
 # PrlMiner CLI 2.2.0
 
+[Windows](README.en.md) · [Linux](LINUX.md) · [HiveOS](HIVEOS.md)
+
 [Русский](README.ru.md) · Run `PrlMiner.exe --lang ru --help` for Russian help.
 
 PrlMiner 自有部分采用 [MITNC-1.0](LICENSE.txt)。Third-party components retain [their own terms](THIRD-PARTY-NOTICES.md).
 
 请在完整解压后的目录运行。示例中的地址和账号均为占位符。Use a public address or an account that belongs to you. The examples contain no real payout credentials.
+
+### Linux x64
+
+```bash
+./PrlMiner --check
+./PrlMiner YOUR_PRL_ADDRESS --worker rig01
+./PrlMiner --lang ru --help
+```
+
+### Windows x64
 
 ```powershell
 .\PrlMiner.exe --help
@@ -14,9 +26,11 @@ PrlMiner 自有部分采用 [MITNC-1.0](LICENSE.txt)。Third-party components re
 .\PrlMiner.exe --list-devices
 .\PrlMiner.exe YOUR_PRL_ADDRESS --worker rig01
 .\PrlMiner.exe --pool stratum+ssl://pool.example:1234 --wallet YOUR_PRL_ADDRESS --worker rig01 --devices 0,2
-.\PrlMiner.exe --pool f2pool --account YOUR.POOL.ACCOUNT --worker rig02
-.\PrlMiner.exe --pool stratum+tls://pool.example:1234 --account YOUR.POOL.ACCOUNT --pass-stdin --duration 300
+.\PrlMiner.exe --pool f2pool --account YOUR_ACCOUNT --worker rig02
+.\PrlMiner.exe --pool stratum+tls://pool.example:1234 --account YOUR_ACCOUNT --pass-stdin --duration 300
 ```
+
+### Options · Параметры · 参数
 
 | 参数 / Option | 含义 / Behavior |
 |---|---|
@@ -27,7 +41,7 @@ PrlMiner 自有部分采用 [MITNC-1.0](LICENSE.txt)。Third-party components re
 | `--verify-package` | 校验程序文件。Check program files. |
 | `--check`, `--list-devices` | 检查本地文件和兼容设备，不登录矿池。Device checks can load GPU drivers. |
 | `--wallet` | PRL 主网公开地址，也可作为首个位置参数。Public payout address. |
-| `--account` | 指定矿池账号。Account login can also use `--wallet YOUR.POOL.ACCOUNT --account-login`. |
+| `--account` | 指定矿池账号。Account login can also use `--wallet YOUR_ACCOUNT --account-login`. |
 | `--pool` | `kryptex` 为默认值。Use `f2pool` or one custom endpoint. Plain host:port and TCP use no encryption. |
 | `--worker` | 1–32 个英文字母、数字、下划线或连字符。Defaults to PrlMiner. |
 | `--devices` | 使用本次设备列表中从 0 开始的序号，逗号分隔。Default all supported cards. |

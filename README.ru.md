@@ -1,5 +1,7 @@
 # PrlMiner 2.2.0 · Windows x64
 
+[Консольная версия для Linux](LINUX.md#русский) · [HiveOS](HIVEOS.md#русский)
+
 **PrlMiner поддерживает майнинг Pearl только по алгоритму V4 FP8, введённому при хардфорке.** Выберите пул, который выдаёт задания V4 FP8.
 
 NVIDIA GeForce RTX 50 · Intel Arc A770 / A750

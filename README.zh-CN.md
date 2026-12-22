@@ -1,5 +1,7 @@
 # PrlMiner 2.2.0 · Windows x64
 
+[Linux 命令行版](LINUX.md#中文) · [HiveOS](HIVEOS.md#中文)
+
 **PrlMiner 仅支持 Pearl 硬分叉后的 V4 FP8 挖矿。** 请选择下发 V4 FP8 任务的矿池。
 
 NVIDIA GeForce RTX 50 · Intel Arc A770 / A750

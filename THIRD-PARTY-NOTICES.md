@@ -1,8 +1,12 @@
 # 第三方软件声明 / Third-party notices
 
-PrlMiner 自有部分采用 [MITNC-1.0](LICENSE.txt)，不改变第三方组件的授权范围。第三方组件适用各自的许可条款。版权和完整文本在二进制分发包的 `licenses` 目录中。此清单列出两个版本的共同组件和 GUI 专用组件。
+PrlMiner 自有部分采用 [MITNC-1.0](LICENSE.txt)，不改变第三方组件的授权范围。第三方组件适用各自的许可条款。版权和完整文本在二进制分发包的 `licenses` 目录中。Linux 和 HiveOS 的声明见各自压缩包内的 `THIRD-PARTY-NOTICES.md` 和 `licenses/` 目录。
 
 [MITNC-1.0](LICENSE.txt) covers only PrlMiner's own work. It grants no additional rights to third-party components. Each package includes applicable third-party grants and notices under `licenses`. References to third-party names identify the respective components and do not imply endorsement.
+
+For Linux and HiveOS, see `THIRD-PARTY-NOTICES.md` and `licenses/` in the downloaded package.
+
+## Windows
 
 | 范围 / Scope | 组件 / Components | 许可文件 / Files |
 |---|---|---|

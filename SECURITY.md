@@ -1,14 +1,24 @@
 # File verification · Проверка файлов · 文件校验
 
-Download `SHA256SUMS.txt` alongside your chosen package. Compare its entry with the PowerShell output for that file. PrlMiner 2.2.0 is distributed without a Windows publisher signature.
+Download [`SHA256SUMS.txt`](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.2.0/SHA256SUMS.txt) and your package to the same directory. Run the command for your platform and check the filename and SHA-256 value.
 
-Скачайте `SHA256SUMS.txt` вместе с выбранным файлом и сравните контрольную сумму с результатом команды PowerShell. Версия 2.2.0 поставляется без подписи издателя Windows.
+Скачайте `SHA256SUMS.txt` и выбранный пакет в один каталог. Выполните команду для вашей системы и проверьте имя файла и контрольную сумму SHA-256.
 
-下载所选安装包或压缩包及 `SHA256SUMS.txt`，在下载目录运行对应的 PowerShell 命令，核对同名文件的校验值。2.2.0 未使用 Windows 发布者签名。
+将 `SHA256SUMS.txt` 和所选安装包下载到同一目录，运行对应系统的命令，核对文件名和 SHA-256 校验值。
+
+### Windows
+
+PrlMiner 2.2.0 for Windows is unsigned. · Версия 2.2.0 для Windows поставляется без подписи издателя. · Windows 2.2.0 版未使用发布者签名。
 
 ```powershell
 Get-FileHash -Algorithm SHA256 -LiteralPath .\PrlMiner.exe
 Get-FileHash -Algorithm SHA256 -LiteralPath .\PrlMiner.zip
+```
+
+### Linux · HiveOS
+
+```bash
+sha256sum --check --ignore-missing SHA256SUMS.txt
 ```
 
 Keep Windows security protections enabled. Stop if the checksums differ. Keep wallet secrets and personal information out of public reports.
