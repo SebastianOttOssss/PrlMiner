@@ -1,0 +1,20 @@
+# 第三方软件声明 / Third-party notices
+
+PrlMiner 自有部分采用 [MITNC-1.0](LICENSE.txt)，不改变第三方组件的授权范围。第三方组件适用各自的许可条款。版权和完整文本在二进制分发包的 `licenses` 目录中。此清单列出两个版本的共同组件和 GUI 专用组件。
+
+[MITNC-1.0](LICENSE.txt) covers only PrlMiner's own work. It grants no additional rights to third-party components. Each package includes applicable third-party grants and notices under `licenses`. References to third-party names identify the respective components and do not imply endorsement.
+
+| 范围 / Scope | 组件 / Components | 许可文件 / Files |
+|---|---|---|
+| Both | [mldsa-native 2.1.0](https://github.com/pq-code-package/mldsa-native/tree/v2.1.0) | `mldsa-native.txt` |
+| Both | Microsoft .NET runtime 10.0.13, Microsoft.Data.Sqlite, System.Drawing.Common, SystemEvents, QRCoder 1.6.0, SQLitePCLRaw 2.1.13 and SQLite | `dotnet/` |
+| Both | Microsoft VC143 CRT and OpenMP app-local runtimes, Copyright Microsoft Corporation | [Visual Studio redistribution terms](https://learn.microsoft.com/en-us/visualstudio/releases/2022/redistribution) |
+| Both | CPython, standard library, Expat, libffi, SQLite, zlib, libmpdec, liblzma and Cython | `Python-3.13.13.txt`, `python/`, `Cython.txt` |
+| Both | OpenSSL 3.0.19. Copyright 1998-2026 The OpenSSL Authors. All rights reserved. | Apache 2.0 in `python/OpenSSL-3.0.19.txt` |
+| Both | CUDA Toolkit 13.0 static runtime, NVIDIA CUTLASS 4.4.2, NVML headers | `CUDA.txt`, `CUTLASS.txt`, `go-nvml.txt` |
+| Both | Intel oneAPI OpenCL loader, OpenCL headers, Intel notices | `intel/` |
+| Both | Pearl, Plonky2, Rust standard library and runtime dependencies, BLAKE3 | `Pearl*.txt`, `Plonky2-*.txt`, `rust/` |
+| GUI | Windows Desktop runtime, Inno Setup and [Simplified Chinese translation](https://jrsoftware.org/files/istrans/) maintained by Zhenghan Yang | `dotnet/WindowsDesktop-LICENSE.txt`, `dotnet/WPF-notices.txt`, `dotnet/WinForms-notices.txt`, `Inno-Setup.txt`, `Inno-Setup-Chinese-MIT.txt` |
+| GUI | Oyster 1.5.0, Pearl wallet, Go 1.26.6, Go modules and Rust bindings | `oyster/`, `Go.txt`, `rust/Wallet-components.txt` |
+
+This software contains source code provided by NVIDIA Corporation. NVIDIA SDK redistributables are provided only as part of the application under the applicable [CUDA distribution terms](https://docs.nvidia.com/cuda/archive/13.0.0/eula/index.html). Device drivers, the standalone Pearl Wallet installer, development tools and third-party mining applications are not included. SQLite core is [public domain](https://www.sqlite.org/copyright.html). The Rust notice collection covers the Windows engine and the Windows wallet binding dependency sets. Some notices also cover optional features excluded from these packages.

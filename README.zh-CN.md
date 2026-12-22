@@ -1,0 +1,24 @@
+# PrlMiner 2.2.0 · Windows x64
+
+**PrlMiner 仅支持 Pearl 硬分叉后的 V4 FP8 挖矿。** 请选择下发 V4 FP8 任务的矿池。
+
+NVIDIA GeForce RTX 50 · Intel Arc A770 / A750
+
+**开发费为已完成工作量的 2%**。矿池费用另计。
+
+## 快速开始
+
+图形版打开后按向导选择显卡，填写 PRL 公开收款地址或创建本机钱包。请在开始挖矿和升级前备份钱包。可在左侧栏底部选择界面语言，保存后重启生效。
+
+命令行版将 PrlMiner.zip 解压到单独的文件夹，在该目录打开 PowerShell。把 YOUR_PRL_ADDRESS 替换为你的 PRL 公开收款地址。
+
+```powershell
+.\PrlMiner.exe --list-devices
+.\PrlMiner.exe YOUR_PRL_ADDRESS --worker rig01
+```
+
+兼容的终端默认显示实时面板。按 **Tab** 切换挖矿统计与硬件监控，**PgUp/PgDn** 翻页，**Q** 停止挖矿。添加 `--no-tui` 可使用滚动日志。
+
+[命令行参数](CLI.md) · [隐私说明](PRIVACY.md) · [文件校验](SECURITY.md)
+
+[MITNC-1.0](LICENSE.txt) · [Third-party notices](THIRD-PARTY-NOTICES.md)
