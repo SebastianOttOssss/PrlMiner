@@ -1,4 +1,4 @@
-# PrlMiner 2.2.0 · Windows x64
+# PrlMiner 2.2.1 · Windows x64
 
 [Linux 命令行版](LINUX.md#中文) · [HiveOS](HIVEOS.md#中文)
 

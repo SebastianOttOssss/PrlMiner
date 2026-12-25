@@ -1,4 +1,4 @@
-# PrlMiner 2.2.0 · Windows x64
+# PrlMiner 2.2.1 · Windows x64
 
 [Консольная версия для Linux](LINUX.md#русский) · [HiveOS](HIVEOS.md#русский)
 

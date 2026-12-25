@@ -1,12 +1,18 @@
-# PrlMiner CLI 2.2.0
+# PrlMiner CLI 2.2.1
 
-[Windows](README.en.md) · [Linux](LINUX.md) · [HiveOS](HIVEOS.md)
+[Windows · English](README.en.md) · [Русский](README.ru.md) · [简体中文](README.zh-CN.md) · [Linux](LINUX.md) · [HiveOS](HIVEOS.md)
 
-[Русский](README.ru.md) · Run `PrlMiner.exe --lang ru --help` for Russian help.
+## English
 
-PrlMiner 自有部分采用 [MITNC-1.0](LICENSE.txt)。Third-party components retain [their own terms](THIRD-PARTY-NOTICES.md).
+Extract the entire archive and run the commands from that directory. Replace the sample address or account with your own public payout details.
 
-请在完整解压后的目录运行。示例中的地址和账号均为占位符。Use a public address or an account that belongs to you. The examples contain no real payout credentials.
+## Русский
+
+Полностью распакуйте архив и выполняйте команды из полученного каталога. Вместо примеров укажите свой публичный адрес для выплат или учётную запись пула.
+
+## 简体中文
+
+完整解压后，在解压目录中运行命令。请把示例中的占位符换成自己的公开收款地址或矿池账号。
 
 ### Linux x64
 
@@ -32,22 +38,22 @@ PrlMiner 自有部分采用 [MITNC-1.0](LICENSE.txt)。Third-party components re
 
 ### Options · Параметры · 参数
 
-| 参数 / Option | 含义 / Behavior |
-|---|---|
-| `--lang ru`, `--lang zh`, `--lang auto` | 俄语、中文或跟随系统（默认）。Also works with standalone commands. |
-| `--tui` | 交互终端默认启用实时面板。Tab switches between mining and hardware. PgUp/PgDn change pages. Q stops mining. |
-| `--no-tui` | 滚动日志。Use scrolling logs for scripts and redirected output. |
-| `--help`, `--version` | 显示说明或版本后退出。No mining. |
-| `--verify-package` | 校验程序文件。Check program files. |
-| `--check`, `--list-devices` | 检查本地文件和兼容设备，不登录矿池。Device checks can load GPU drivers. |
-| `--wallet` | PRL 主网公开地址，也可作为首个位置参数。Public payout address. |
-| `--account` | 指定矿池账号。Account login can also use `--wallet YOUR_ACCOUNT --account-login`. |
-| `--pool` | `kryptex` 为默认值。Use `f2pool` or one custom endpoint. Plain host:port and TCP use no encryption. |
-| `--worker` | 1–32 个英文字母、数字、下划线或连字符。Defaults to PrlMiner. |
-| `--devices` | 使用本次设备列表中从 0 开始的序号，逗号分隔。Default all supported cards. |
-| `--pass-stdin` | 从标准输入读一行，交互式输入不回显。Use for a private pool password only. |
-| `--pass` | 默认 x。Only for public options such as d=1000. Visible in the command line and shell history. |
-| `--duration` | 开挖后最多运行 1–86400 秒。Omit to run until Ctrl+C. |
+| Option · Параметр · 参数 | English | Русский | 简体中文 |
+|---|---|---|---|
+| `--lang ru`, `--lang zh`, `--lang auto` | Russian, Chinese or system default | Русский, китайский или язык системы | 俄语、中文或跟随系统 |
+| `--tui` | Live dashboard. Tab switches views, PgUp/PgDn turn pages, Q stops mining. | Панель мониторинга. Tab меняет вид, PgUp/PgDn листают страницы, Q останавливает майнинг. | 实时面板。Tab 切换视图，PgUp/PgDn 翻页，Q 停止挖矿。 |
+| `--no-tui` | Scrolling logs for scripts | Построчный журнал для скриптов | 脚本使用滚动日志 |
+| `--help`, `--version` | Show help or version and exit | Показать справку или версию и выйти | 显示帮助或版本后退出 |
+| `--verify-package` | Verify local files | Проверить локальные файлы | 校验本地文件 |
+| `--check`, `--list-devices` | Check hardware or list devices without logging in to a pool | Проверить оборудование или вывести список карт без входа на пул | 检查硬件或列出设备，不登录矿池 |
+| `--wallet` | Public PRL payout address, also accepted as the first argument | Публичный адрес PRL, можно указать первым аргументом | PRL 公开收款地址，也可用作首个位置参数 |
+| `--account` | Pool account | Учётная запись пула | 矿池账号 |
+| `--pool` | `kryptex` by default, `f2pool` or one custom URL. Plain TCP is unencrypted. | По умолчанию `kryptex`, также `f2pool` или один URL. Обычный TCP без шифрования. | 默认 `kryptex`，也可用 `f2pool` 或自定义地址。普通 TCP 不加密。 |
+| `--worker` | 1–32 Latin letters, digits, underscores or hyphens. Default PrlMiner. | 1–32 латинские буквы, цифры, знаки подчёркивания или дефисы. По умолчанию PrlMiner. | 1–32 个英文字母、数字、下划线或连字符，默认 PrlMiner。 |
+| `--devices` | Comma-separated indexes starting at 0. Defaults to all supported GPUs. | Номера карт с нуля через запятую. По умолчанию все поддерживаемые карты. | 编号从 0 开始，用逗号分隔，默认使用全部兼容显卡。 |
+| `--pass-stdin` | Read a private pool password from standard input | Ввести пароль пула через стандартный ввод | 从标准输入读取私密矿池密码 |
+| `--pass` | Public options only. Visible in command history. Default x. | Только для открытых параметров. Значение видно в истории команд. По умолчанию x. | 仅用于公开参数，命令历史可见，默认 x。 |
+| `--duration` | 1–86400 seconds. Omit to run until stopped. | 1–86400 секунд. Без параметра работает до остановки. | 运行 1–86400 秒，省略则持续运行至手动停止。 |
 
 A/R/S — Accepted / Rejected / Stale · Принятые / отклонённые / устаревшие шары · 接受 / 拒绝 / 过期
 
@@ -59,4 +65,4 @@ Developer fee is 2% of completed work. Pool fees are separate.
 
 开发费按已完成工作量的 2% 收取，矿池费用另计。
 
-[Privacy](PRIVACY.md) · [MITNC-1.0](LICENSE.txt)
+[Privacy · Конфиденциальность · 隐私](PRIVACY.md) · [MITNC-1.0](LICENSE.txt) · [Third-party notices · Лицензии · 第三方声明](THIRD-PARTY-NOTICES.md)

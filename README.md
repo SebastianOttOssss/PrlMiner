@@ -1,12 +1,14 @@
-# PrlMiner 2.2.0
+# PrlMiner 2.2.1
 
 [English](#english) · [Русский](#русский) · [简体中文](#简体中文)
 
 **Pearl (PRL) · V4 FP8 · Windows 10 / 11 x64 · Linux x64 · HiveOS**
 
-[Windows GUI](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.2.0/PrlMiner.exe) · [Windows CLI](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.2.0/PrlMiner.zip) · [Linux CLI](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.2.0/PrlMiner-linux-x64-2.2.0.tar.gz) · [HiveOS](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.2.0/prlminer-2.2.0.tar.gz) · [SHA-256](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.2.0/SHA256SUMS.txt)
+[Windows GUI](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.2.1/PrlMiner.exe) · [Windows CLI](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.2.1/PrlMiner.zip) · [Linux CLI](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.2.1/PrlMiner-linux-x64-2.2.1.tar.gz) · [HiveOS](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.2.1/prlminer-2.2.1.tar.gz) · [SHA-256](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.2.1/SHA256SUMS.txt)
 
 ## English
+
+**2.2.1** · Improved hashrate stability during extended mining sessions on Intel Arc GPUs.
 
 **PrlMiner supports only the Pearl V4 FP8 algorithm introduced by the hard fork.** Choose a pool that serves V4 FP8 jobs.
 
@@ -35,10 +37,10 @@ The RTX 5090 and Arc A770 ran together for 120 seconds. The table shows median r
 
 ### Download and start
 
-- **Windows GUI** · [`PrlMiner.exe`](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.2.0/PrlMiner.exe) — Run the installer, choose a payout address or create a local wallet, select your GPUs and start mining.
-- **Windows CLI** · [`PrlMiner.zip`](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.2.0/PrlMiner.zip) — Extract the ZIP and open PowerShell in the extracted folder.
-- **Linux CLI** · [`PrlMiner-linux-x64-2.2.0.tar.gz`](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.2.0/PrlMiner-linux-x64-2.2.0.tar.gz) — Extract the archive and open a terminal in the `PrlMiner` folder. [Linux guide](LINUX.md)
-- **HiveOS** · [`prlminer-2.2.0.tar.gz`](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.2.0/prlminer-2.2.0.tar.gz) — Select **Custom miner** in your Flight Sheet and use `prlminer` as the miner name. [HiveOS setup](HIVEOS.md)
+- **Windows GUI** · [`PrlMiner.exe`](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.2.1/PrlMiner.exe) — Run the installer, choose a payout address or create a local wallet, select your GPUs and start mining.
+- **Windows CLI** · [`PrlMiner.zip`](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.2.1/PrlMiner.zip) — Extract the ZIP and open PowerShell in the extracted folder.
+- **Linux CLI** · [`PrlMiner-linux-x64-2.2.1.tar.gz`](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.2.1/PrlMiner-linux-x64-2.2.1.tar.gz) — Extract the archive and open a terminal in the `PrlMiner` folder. [Linux guide](LINUX.md)
+- **HiveOS** · [`prlminer-2.2.1.tar.gz`](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.2.1/prlminer-2.2.1.tar.gz) — Select **Custom miner** in your Flight Sheet and use `prlminer` as the miner name. [HiveOS setup](HIVEOS.md)
 
 Replace `YOUR_PRL_ADDRESS` with your public PRL mainnet address.
 
@@ -59,6 +61,8 @@ The live dashboard opens automatically in supported terminals. Press **Tab** to 
 ---
 
 ## Русский
+
+**2.2.1** · Улучшена стабильность хешрейта при длительном майнинге на видеокартах Intel Arc.
 
 **PrlMiner поддерживает майнинг Pearl только по алгоритму V4 FP8, введённому при хардфорке.** Выберите пул, который выдаёт задания V4 FP8.
 
@@ -87,10 +91,10 @@ RTX 5090 и Arc A770 работали одновременно в течение
 
 ### Загрузка и запуск
 
-- **Windows с графическим интерфейсом** · [`PrlMiner.exe`](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.2.0/PrlMiner.exe) — Запустите установщик, укажите адрес для выплат или создайте локальный кошелёк, выберите видеокарты и начните майнинг.
-- **Консольная версия для Windows** · [`PrlMiner.zip`](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.2.0/PrlMiner.zip) — Распакуйте ZIP-архив и откройте PowerShell в папке с программой.
-- **Консольная версия для Linux** · [`PrlMiner-linux-x64-2.2.0.tar.gz`](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.2.0/PrlMiner-linux-x64-2.2.0.tar.gz) — Распакуйте архив и откройте терминал в каталоге `PrlMiner`. [Руководство для Linux](LINUX.md#русский)
-- **HiveOS** · [`prlminer-2.2.0.tar.gz`](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.2.0/prlminer-2.2.0.tar.gz) — В полётном листе выберите **Custom miner** и укажите имя майнера `prlminer`. [Настройка HiveOS](HIVEOS.md#русский)
+- **Windows с графическим интерфейсом** · [`PrlMiner.exe`](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.2.1/PrlMiner.exe) — Запустите установщик, укажите адрес для выплат или создайте локальный кошелёк, выберите видеокарты и начните майнинг.
+- **Консольная версия для Windows** · [`PrlMiner.zip`](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.2.1/PrlMiner.zip) — Распакуйте ZIP-архив и откройте PowerShell в папке с программой.
+- **Консольная версия для Linux** · [`PrlMiner-linux-x64-2.2.1.tar.gz`](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.2.1/PrlMiner-linux-x64-2.2.1.tar.gz) — Распакуйте архив и откройте терминал в каталоге `PrlMiner`. [Руководство для Linux](LINUX.md#русский)
+- **HiveOS** · [`prlminer-2.2.1.tar.gz`](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.2.1/prlminer-2.2.1.tar.gz) — В полётном листе выберите **Custom miner** и укажите имя майнера `prlminer`. [Настройка HiveOS](HIVEOS.md#русский)
 
 Вместо `YOUR_PRL_ADDRESS` укажите свой публичный адрес в основной сети PRL.
 
@@ -111,6 +115,8 @@ RTX 5090 и Arc A770 работали одновременно в течение
 ---
 
 ## 简体中文
+
+**2.2.1** · 优化了 Intel Arc 显卡长时间挖矿时的算力稳定性。
 
 **PrlMiner 仅支持 Pearl 硬分叉后的 V4 FP8 挖矿。** 请选择下发 V4 FP8 任务的矿池。
 
@@ -139,10 +145,10 @@ RTX 5090 和 Arc A770 同时运行 120 秒，取预热 20 秒后的稳态中位�
 
 ### 下载与启动
 
-- **Windows 图形安装版** · [`PrlMiner.exe`](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.2.0/PrlMiner.exe) — 运行安装程序，填写收款地址或创建本机钱包，选择显卡后开始挖矿。
-- **Windows 命令行版** · [`PrlMiner.zip`](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.2.0/PrlMiner.zip) — 完整解压，在程序目录打开 PowerShell。
-- **Linux 命令行版** · [`PrlMiner-linux-x64-2.2.0.tar.gz`](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.2.0/PrlMiner-linux-x64-2.2.0.tar.gz) — 解压后在 `PrlMiner` 目录打开终端。[Linux 使用说明](LINUX.md#中文)
-- **HiveOS** · [`prlminer-2.2.0.tar.gz`](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.2.0/prlminer-2.2.0.tar.gz) — 在飞行表中选择 **Custom miner**，矿工名称填 `prlminer`。[HiveOS 设置指南](HIVEOS.md#中文)
+- **Windows 图形安装版** · [`PrlMiner.exe`](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.2.1/PrlMiner.exe) — 运行安装程序，填写收款地址或创建本机钱包，选择显卡后开始挖矿。
+- **Windows 命令行版** · [`PrlMiner.zip`](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.2.1/PrlMiner.zip) — 完整解压，在程序目录打开 PowerShell。
+- **Linux 命令行版** · [`PrlMiner-linux-x64-2.2.1.tar.gz`](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.2.1/PrlMiner-linux-x64-2.2.1.tar.gz) — 解压后在 `PrlMiner` 目录打开终端。[Linux 使用说明](LINUX.md#中文)
+- **HiveOS** · [`prlminer-2.2.1.tar.gz`](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.2.1/prlminer-2.2.1.tar.gz) — 在飞行表中选择 **Custom miner**，矿工名称填 `prlminer`。[HiveOS 设置指南](HIVEOS.md#中文)
 
 将 `YOUR_PRL_ADDRESS` 替换为自己的 PRL 主网公开地址。
 

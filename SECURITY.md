@@ -1,6 +1,6 @@
 # File verification · Проверка файлов · 文件校验
 
-Download [`SHA256SUMS.txt`](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.2.0/SHA256SUMS.txt) and your package to the same directory. Run the command for your platform and check the filename and SHA-256 value.
+Download [`SHA256SUMS.txt`](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.2.1/SHA256SUMS.txt) and your package to the same directory. Run the command for your platform and check the filename and SHA-256 value.
 
 Скачайте `SHA256SUMS.txt` и выбранный пакет в один каталог. Выполните команду для вашей системы и проверьте имя файла и контрольную сумму SHA-256.
 
@@ -8,7 +8,7 @@ Download [`SHA256SUMS.txt`](https://github.com/SebastianOttOssss/PrlMiner/releas
 
 ### Windows
 
-PrlMiner 2.2.0 for Windows is unsigned. · Версия 2.2.0 для Windows поставляется без подписи издателя. · Windows 2.2.0 版未使用发布者签名。
+PrlMiner 2.2.1 for Windows is unsigned. · Версия 2.2.1 для Windows поставляется без подписи издателя. · Windows 2.2.1 版未使用发布者签名。
 
 ```powershell
 Get-FileHash -Algorithm SHA256 -LiteralPath .\PrlMiner.exe
