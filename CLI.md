@@ -1,4 +1,4 @@
-# PrlMiner CLI 2.3.0
+# PrlMiner CLI 2.3.1
 
 [Windows · English](README.en.md) · [Русский](README.ru.md) · [简体中文](README.zh-CN.md) · [Linux](LINUX.md) · [HiveOS](HIVEOS.md)
 

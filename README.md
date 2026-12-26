@@ -1,14 +1,14 @@
-# PrlMiner 2.3.0
+# PrlMiner 2.3.1
 
 [English](#english) · [Русский](#русский) · [简体中文](#简体中文)
 
 **Pearl (PRL) · V4 FP8 · Windows 10 / 11 x64 · Linux x64 · HiveOS**
 
-[Windows GUI](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.3.0/PrlMiner.exe) · [Windows CLI](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.3.0/PrlMiner.zip) · [Linux CLI](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.3.0/PrlMiner-linux-x64-2.3.0.tar.gz) · [HiveOS](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.3.0/prlminer-2.3.0.tar.gz) · [SHA-256](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.3.0/SHA256SUMS.txt)
+[Windows GUI](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.3.1/PrlMiner.exe) · [Windows CLI](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.3.1/PrlMiner.zip) · [Linux CLI](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.3.1/PrlMiner-linux-x64-2.3.1.tar.gz) · [HiveOS](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.3.1/prlminer-2.3.1.tar.gz) · [SHA-256](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.3.1/SHA256SUMS.txt)
 
 ## English
 
-**2.3.0** · Improved mining efficiency on GeForce RTX 50 Series GPUs. Windows tuning profiles now select the memory clock automatically for each GPU model.
+**2.3.1** · Lower power consumption and higher mining efficiency on GeForce RTX 50 Series GPUs.
 
 **PrlMiner supports only the Pearl V4 FP8 algorithm introduced by the hard fork.** Choose a pool that serves V4 FP8 jobs.
 
@@ -29,16 +29,16 @@ Kryptex is the default pool. For F2Pool, replace the wallet address with `--pool
 
 | GPU series | Hashrate (TH/s) | Power (W) | Efficiency (TH/J) | % of theoretical peak | Tuning |
 |---|---:|---:|---:|---:|---|
-| RTX 5090 | 278.40 | 289.18 | 0.9627 | 99.21% | Core +350 MHz, measured at 1612 MHz, memory locked at 810 MHz |
+| RTX 5090 | 279.74 | 279.49 | 1.0009 | 99.19% | Core 1620 MHz, memory 810 MHz |
 | RTX 5060 Ti | 98.107 | 122.17 | 0.8030 | 98.86% | Core +400 MHz, measured at 2692 MHz, memory at 7001 MHz |
 | Arc A770 | 34.10 | 210 | 0.1624 | 54.77% | Intel overclocking slider at 40%, measured core clock 1900 MHz |
 
 ### Download and start
 
-- **Windows GUI** · [`PrlMiner.exe`](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.3.0/PrlMiner.exe) — Run the installer, choose a payout address or create a local wallet, select your GPUs and start mining.
-- **Windows CLI** · [`PrlMiner.zip`](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.3.0/PrlMiner.zip) — Extract the ZIP and open PowerShell in the extracted folder.
-- **Linux CLI** · [`PrlMiner-linux-x64-2.3.0.tar.gz`](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.3.0/PrlMiner-linux-x64-2.3.0.tar.gz) — Extract the archive and open a terminal in the `PrlMiner` folder. [Linux guide](LINUX.md)
-- **HiveOS** · [`prlminer-2.3.0.tar.gz`](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.3.0/prlminer-2.3.0.tar.gz) — Select **Custom miner** in your Flight Sheet and use `prlminer` as the miner name. [HiveOS setup](HIVEOS.md)
+- **Windows GUI** · [`PrlMiner.exe`](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.3.1/PrlMiner.exe) — Run the installer, choose a payout address or create a local wallet, select your GPUs and start mining.
+- **Windows CLI** · [`PrlMiner.zip`](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.3.1/PrlMiner.zip) — Extract the ZIP and open PowerShell in the extracted folder.
+- **Linux CLI** · [`PrlMiner-linux-x64-2.3.1.tar.gz`](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.3.1/PrlMiner-linux-x64-2.3.1.tar.gz) — Extract the archive and open a terminal in the `PrlMiner` folder. [Linux guide](LINUX.md)
+- **HiveOS** · [`prlminer-2.3.1.tar.gz`](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.3.1/prlminer-2.3.1.tar.gz) — Select **Custom miner** in your Flight Sheet and use `prlminer` as the miner name. [HiveOS setup](HIVEOS.md)
 
 Replace `YOUR_PRL_ADDRESS` with your public PRL mainnet address.
 
@@ -60,7 +60,7 @@ The live dashboard opens automatically in supported terminals. Press **Tab** to 
 
 ## Русский
 
-**2.3.0** · Повышена энергоэффективность майнинга на GeForce RTX 50. При применении профиля в Windows частота видеопамяти подбирается автоматически для каждой модели.
+**2.3.1** · Снижено энергопотребление и повышена энергоэффективность майнинга на видеокартах GeForce RTX 50.
 
 **PrlMiner поддерживает майнинг Pearl только по алгоритму V4 FP8, введённому при хардфорке.** Выберите пул, который выдаёт задания V4 FP8.
 
@@ -81,16 +81,16 @@ The live dashboard opens automatically in supported terminals. Press **Tab** to 
 
 | Серия | Хешрейт (TH/s) | Мощность (Вт) | Энергоэффективность (TH/J) | Доля от теоретического пика | Настройки |
 |---|---:|---:|---:|---:|---|
-| RTX 5090 | 278,40 | 289,18 | 0,9627 | 99,21% | Смещение частоты ядра +350 МГц, фактическая частота 1612 МГц, память зафиксирована на 810 МГц |
+| RTX 5090 | 279,74 | 279,49 | 1,0009 | 99,19% | Ядро 1620 МГц, память 810 МГц |
 | RTX 5060 Ti | 98,107 | 122,17 | 0,8030 | 98,86% | Смещение частоты ядра +400 МГц, фактическая частота ядра 2692 МГц, память 7001 МГц |
 | Arc A770 | 34,10 | 210 | 0,1624 | 54,77% | Ползунок разгона в утилите Intel — 40%, фактическая частота ядра 1900 МГц |
 
 ### Загрузка и запуск
 
-- **Windows с графическим интерфейсом** · [`PrlMiner.exe`](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.3.0/PrlMiner.exe) — Запустите установщик, укажите адрес для выплат или создайте локальный кошелёк, выберите видеокарты и начните майнинг.
-- **Консольная версия для Windows** · [`PrlMiner.zip`](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.3.0/PrlMiner.zip) — Распакуйте ZIP-архив и откройте PowerShell в папке с программой.
-- **Консольная версия для Linux** · [`PrlMiner-linux-x64-2.3.0.tar.gz`](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.3.0/PrlMiner-linux-x64-2.3.0.tar.gz) — Распакуйте архив и откройте терминал в каталоге `PrlMiner`. [Руководство для Linux](LINUX.md#русский)
-- **HiveOS** · [`prlminer-2.3.0.tar.gz`](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.3.0/prlminer-2.3.0.tar.gz) — В полётном листе выберите **Custom miner** и укажите имя майнера `prlminer`. [Настройка HiveOS](HIVEOS.md#русский)
+- **Windows с графическим интерфейсом** · [`PrlMiner.exe`](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.3.1/PrlMiner.exe) — Запустите установщик, укажите адрес для выплат или создайте локальный кошелёк, выберите видеокарты и начните майнинг.
+- **Консольная версия для Windows** · [`PrlMiner.zip`](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.3.1/PrlMiner.zip) — Распакуйте ZIP-архив и откройте PowerShell в папке с программой.
+- **Консольная версия для Linux** · [`PrlMiner-linux-x64-2.3.1.tar.gz`](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.3.1/PrlMiner-linux-x64-2.3.1.tar.gz) — Распакуйте архив и откройте терминал в каталоге `PrlMiner`. [Руководство для Linux](LINUX.md#русский)
+- **HiveOS** · [`prlminer-2.3.1.tar.gz`](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.3.1/prlminer-2.3.1.tar.gz) — В полётном листе выберите **Custom miner** и укажите имя майнера `prlminer`. [Настройка HiveOS](HIVEOS.md#русский)
 
 Вместо `YOUR_PRL_ADDRESS` укажите свой публичный адрес в основной сети PRL.
 
@@ -112,7 +112,7 @@ The live dashboard opens automatically in supported terminals. Press **Tab** to 
 
 ## 简体中文
 
-**2.3.0** · 优化 RTX 50 系列显卡的挖矿能效。Windows 版应用调频方案时，自动按显卡型号选择显存频率。
+**2.3.1** · 降低 GeForce RTX 50 系列显卡的挖矿功耗，提高能效。
 
 **PrlMiner 仅支持 Pearl 硬分叉后的 V4 FP8 挖矿。** 请选择下发 V4 FP8 任务的矿池。
 
@@ -133,16 +133,16 @@ The live dashboard opens automatically in supported terminals. Press **Tab** to 
 
 | 显卡系列 | 算力 (TH/s) | 功耗 (W) | 能效 (TH/J) | 理论峰值达成率 | 调频方式 |
 |---|---:|---:|---:|---:|---|
-| RTX 5090 | 278.40 | 289.18 | 0.9627 | 99.21% | 核心偏移 +350 MHz，实测核心 1612 MHz，显存锁定 810 MHz |
+| RTX 5090 | 279.74 | 279.49 | 1.0009 | 99.19% | 核心 1620 MHz，显存 810 MHz |
 | RTX 5060 Ti | 98.107 | 122.17 | 0.8030 | 98.86% | 核心偏移 +400 MHz，实测核心 2692 MHz，显存 7001 MHz |
 | Arc A770 | 34.10 | 210 | 0.1624 | 54.77% | Intel 官方超频 40%，实测核心 1900 MHz |
 
 ### 下载与启动
 
-- **Windows 图形安装版** · [`PrlMiner.exe`](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.3.0/PrlMiner.exe) — 运行安装程序，填写收款地址或创建本机钱包，选择显卡后开始挖矿。
-- **Windows 命令行版** · [`PrlMiner.zip`](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.3.0/PrlMiner.zip) — 完整解压，在程序目录打开 PowerShell。
-- **Linux 命令行版** · [`PrlMiner-linux-x64-2.3.0.tar.gz`](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.3.0/PrlMiner-linux-x64-2.3.0.tar.gz) — 解压后在 `PrlMiner` 目录打开终端。[Linux 使用说明](LINUX.md#中文)
-- **HiveOS** · [`prlminer-2.3.0.tar.gz`](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.3.0/prlminer-2.3.0.tar.gz) — 在飞行表中选择 **Custom miner**，矿工名称填 `prlminer`。[HiveOS 设置指南](HIVEOS.md#中文)
+- **Windows 图形安装版** · [`PrlMiner.exe`](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.3.1/PrlMiner.exe) — 运行安装程序，填写收款地址或创建本机钱包，选择显卡后开始挖矿。
+- **Windows 命令行版** · [`PrlMiner.zip`](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.3.1/PrlMiner.zip) — 完整解压，在程序目录打开 PowerShell。
+- **Linux 命令行版** · [`PrlMiner-linux-x64-2.3.1.tar.gz`](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.3.1/PrlMiner-linux-x64-2.3.1.tar.gz) — 解压后在 `PrlMiner` 目录打开终端。[Linux 使用说明](LINUX.md#中文)
+- **HiveOS** · [`prlminer-2.3.1.tar.gz`](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.3.1/prlminer-2.3.1.tar.gz) — 在飞行表中选择 **Custom miner**，矿工名称填 `prlminer`。[HiveOS 设置指南](HIVEOS.md#中文)
 
 将 `YOUR_PRL_ADDRESS` 替换为自己的 PRL 主网公开地址。
 
