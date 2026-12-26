@@ -1,15 +1,15 @@
-# PrlMiner 2.2.1 · Linux x64
+# PrlMiner 2.3.0 · Linux x64
 
 **Pearl (PRL) · V4 FP8**
 
-[`PrlMiner-linux-x64-2.2.1.tar.gz`](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.2.1/PrlMiner-linux-x64-2.2.1.tar.gz) · [SHA-256](SECURITY.md) · [HiveOS](HIVEOS.md)
+[`PrlMiner-linux-x64-2.3.0.tar.gz`](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.3.0/PrlMiner-linux-x64-2.3.0.tar.gz) · [SHA-256](SECURITY.md) · [HiveOS](HIVEOS.md)
 
 | NVIDIA GeForce | Intel Arc |
 |---|---|
 | RTX 5090, 5080, 5070 Ti, 5070, 5060 Ti, 5060, 5050 | A770, A750 |
 
 ```bash
-tar -xzf PrlMiner-linux-x64-2.2.1.tar.gz
+tar -xzf PrlMiner-linux-x64-2.3.0.tar.gz
 cd PrlMiner
 ```
 

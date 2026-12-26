@@ -1,13 +1,13 @@
-# PrlMiner 2.2.1
+# PrlMiner 2.3.0
 
 ## English
 
-- Improved hashrate stability during extended mining sessions on Intel Arc GPUs.
+Improved mining efficiency on GeForce RTX 50 Series GPUs. Windows tuning profiles now select the memory clock automatically for each GPU model.
 
 ## Русский
 
-- Улучшена стабильность хешрейта при длительном майнинге на видеокартах Intel Arc.
+Повышена энергоэффективность майнинга на GeForce RTX 50. При применении профиля в Windows частота видеопамяти подбирается автоматически для каждой модели.
 
 ## 简体中文
 
-- 优化了 Intel Arc 显卡长时间挖矿时的算力稳定性。
+优化 RTX 50 系列显卡的挖矿能效。Windows 版应用调频方案时，自动按显卡型号选择显存频率。
