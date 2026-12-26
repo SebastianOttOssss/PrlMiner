@@ -10,9 +10,11 @@
 
 Lower power consumption on GeForce RTX 50 Series GPUs.
 
-**RTX 5090 series · Windows · 1620 MHz**
+#### Windows
 
-279.74 TH/s at 279.49 W · 1.0009 TH/J · 99.19% of theoretical peak
+| GPU series | Hashrate (TH/s) | Power (W) | Efficiency (TH/J) | % of theoretical peak | Tuning |
+|---|---:|---:|---:|---:|---|
+| RTX 5090 | 279.74 | 279.49 | 1.0009 | 99.19% | Core +350 MHz, measured at 1620 MHz, memory at 810 MHz |
 
 Compared with the published v2.3.0 figures, efficiency increased **3.97%**, hashrate increased **0.48%**, and power draw fell **9.69 W**.
 
@@ -20,9 +22,11 @@ Compared with the published v2.3.0 figures, efficiency increased **3.97%**, hash
 
 Снижено энергопотребление видеокарт GeForce RTX 50.
 
-**Серия RTX 5090 · Windows · 1620 МГц**
+#### Windows
 
-279,74 TH/s при 279,49 Вт · 1,0009 TH/J · 99,19% от теоретического пика
+| Серия | Хешрейт (TH/s) | Мощность (Вт) | Энергоэффективность (TH/J) | Доля от теоретического пика | Настройки |
+|---|---:|---:|---:|---:|---|
+| RTX 5090 | 279,74 | 279,49 | 1,0009 | 99,19% | Смещение частоты ядра +350 МГц, фактическая частота ядра 1620 МГц, память 810 МГц |
 
 По сравнению с опубликованными показателями v2.3.0 энергоэффективность выросла **на 3,97%**, хешрейт — **на 0,48%**, а потребляемая мощность снизилась **на 9,69 Вт**.
 
@@ -30,8 +34,10 @@ Compared with the published v2.3.0 figures, efficiency increased **3.97%**, hash
 
 降低 GeForce RTX 50 系列显卡的挖矿功耗。
 
-**RTX 5090 系列 · Windows · 1620 MHz**
+#### Windows
 
-算力 279.74 TH/s · 功耗 279.49 W · 能效 1.0009 TH/J · 峰值达成率 99.19%
+| 显卡系列 | 算力 (TH/s) | 功耗 (W) | 能效 (TH/J) | 理论峰值达成率 | 调频方式 |
+|---|---:|---:|---:|---:|---|
+| RTX 5090 | 279.74 | 279.49 | 1.0009 | 99.19% | 核心偏移 +350 MHz，实测核心 1620 MHz，显存 810 MHz |
 
 与 v2.3.0 的公开数据相比，能效提高 **3.97%**，算力提高 **0.48%**，整卡功耗降低 **9.69 W**。
