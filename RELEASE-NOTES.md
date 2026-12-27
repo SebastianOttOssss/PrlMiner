@@ -1,43 +1,40 @@
-# PrlMiner 2.3.1 · Windows x64 · Linux x64 · HiveOS
+# PrlMiner 2.3.2 · Windows x64 · Linux x64 · HiveOS
 
 **Pearl (PRL) · V4 FP8 · NVIDIA GeForce RTX 50 · Intel Arc A770 / A750**
 
 | Windows GUI | Windows CLI | Linux x64 CLI | HiveOS |
 |---|---|---|---|
-| [`PrlMiner.exe`](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.3.1/PrlMiner.exe) | [`PrlMiner.zip`](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.3.1/PrlMiner.zip) | [`PrlMiner-linux-x64-2.3.1.tar.gz`](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.3.1/PrlMiner-linux-x64-2.3.1.tar.gz) | [`prlminer-2.3.1.tar.gz`](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.3.1/prlminer-2.3.1.tar.gz) |
+| [`PrlMiner.exe`](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.3.2/PrlMiner.exe) | [`PrlMiner.zip`](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.3.2/PrlMiner.zip) | [`PrlMiner-linux-x64-2.3.2.tar.gz`](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.3.2/PrlMiner-linux-x64-2.3.2.tar.gz) | [`prlminer-2.3.2.tar.gz`](https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.3.2/prlminer-2.3.2.tar.gz) |
 
 ### English
 
-Lower power consumption on GeForce RTX 50 Series GPUs.
+PrlMiner 2.3.2 adds per-GPU power tuning for NVIDIA GeForce RTX 50 cards. You can adjust the native GPC → XBAR ratio where available. Other compatible cards offer separate XBAR and SYS frequency offsets. Tuning is off by default.
 
-#### Windows · 2.3.0 → 2.3.1
+#### Windows · Power tuning comparison
 
-| GPU series | Hashrate (TH/s) | Power (W) | Efficiency (TH/J) | Peak | Tuning (2.3.1) |
-|---|---:|---:|---:|---:|---|
-| RTX 5090 | 278.40 → **279.74** | 289.18 → **279.49** | 0.9627 → **1.0009** | 99.21% → **99.19%** | Core +350 MHz, measured at 1620 MHz, memory at 810 MHz |
-
-Compared with the published v2.3.0 figures, efficiency increased **3.97%**, hashrate increased **0.48%**, and power draw fell **9.69 W**.
+| GPU series | Setting | XBAR (MHz) | SYS (MHz) | Hashrate (TH/s) | Power (W) | Efficiency (TH/J) |
+|---|---|---:|---:|---:|---:|---:|
+| RTX 5090<br>Core 1620 MHz | Ratio 1.0 → **0.6** | 1627 → **975** | 1635 → **990** | 279.64 → **279.47**<br>−0.17 TH/s | 287.79 → **283.82**<br>−3.97 W | 0.9717 → **0.9847** |
+| RTX 5060 Ti<br>v2.3.1 baseline | Offsets | **−1000** | **−1000** | **98.19**<br>unchanged | 118.50 → **117.50**<br>−1.00 W | 0.8286 → **0.8357** |
 
 ### Русский
 
-Снижено энергопотребление видеокарт GeForce RTX 50.
+В PrlMiner 2.3.2 появились настройки энергопотребления для NVIDIA GeForce RTX 50. Для каждой совместимой карты можно задать штатный коэффициент GPC → XBAR или, если он недоступен, отдельные смещения частот XBAR и SYS. По умолчанию настройка выключена.
 
-#### Windows · 2.3.0 → 2.3.1
+#### Windows · Сравнение энергопотребления
 
-| Серия | Хешрейт (TH/s) | Мощность (Вт) | Энергоэффективность (TH/J) | Доля от пика | Настройки (2.3.1) |
-|---|---:|---:|---:|---:|---|
-| RTX 5090 | 278,40 → **279,74** | 289,18 → **279,49** | 0,9627 → **1,0009** | 99,21% → **99,19%** | Смещение частоты ядра +350 МГц, фактическая частота ядра 1620 МГц, память 810 МГц |
-
-По сравнению с опубликованными показателями v2.3.0 энергоэффективность выросла **на 3,97%**, хешрейт — **на 0,48%**, а потребляемая мощность снизилась **на 9,69 Вт**.
+| Серия | Настройка | XBAR (МГц) | SYS (МГц) | Хешрейт (TH/s) | Мощность (Вт) | Энергоэффективность (TH/J) |
+|---|---|---:|---:|---:|---:|---:|
+| RTX 5090<br>Ядро 1620 МГц | Коэффициент 1,0 → **0,6** | 1627 → **975** | 1635 → **990** | 279,64 → **279,47**<br>−0,17 TH/s | 287,79 → **283,82**<br>−3,97 Вт | 0,9717 → **0,9847** |
+| RTX 5060 Ti<br>База — v2.3.1 | Смещения | **−1000** | **−1000** | **98,19**<br>без изменений | 118,50 → **117,50**<br>−1,00 Вт | 0,8286 → **0,8357** |
 
 ### 简体中文
 
-降低 GeForce RTX 50 系列显卡的挖矿功耗。
+PrlMiner 2.3.2 新增 NVIDIA GeForce RTX 50 系列显卡功耗优化功能。每张卡可单独设置，默认关闭。支持原生比例的卡可调整 GPC → XBAR 联动比例，其他兼容卡可分别设置 XBAR 和 SYS 频率偏移。
 
-#### Windows 性能对比 · 2.3.0 → 2.3.1
+#### Windows 功耗优化对比
 
-| 显卡系列 | 算力 (TH/s) | 功耗 (W) | 能效 (TH/J) | 峰值达成率 | 调频方式（2.3.1） |
-|---|---:|---:|---:|---:|---|
-| RTX 5090 | 278.40 → **279.74** | 289.18 → **279.49** | 0.9627 → **1.0009** | 99.21% → **99.19%** | 核心偏移 +350 MHz，实测核心 1620 MHz，显存 810 MHz |
-
-与 v2.3.0 的公开数据相比，能效提高 **3.97%**，算力提高 **0.48%**，整卡功耗降低 **9.69 W**。
+| 显卡系列 | 调节方式 | XBAR (MHz) | SYS (MHz) | 算力 (TH/s) | 功耗 (W) | 能效 (TH/J) |
+|---|---|---:|---:|---:|---:|---:|
+| RTX 5090<br>核心 1620 MHz | 联动比例 1.0 → **0.6** | 1627 → **975** | 1635 → **990** | 279.64 → **279.47**<br>−0.17 TH/s | 287.79 → **283.82**<br>−3.97 W | 0.9717 → **0.9847** |
+| RTX 5060 Ti<br>基准 v2.3.1 | 频率偏移 | **−1000** | **−1000** | **98.19**<br>不变 | 118.50 → **117.50**<br>−1.00 W | 0.8286 → **0.8357** |

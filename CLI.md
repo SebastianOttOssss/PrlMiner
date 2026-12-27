@@ -1,4 +1,4 @@
-# PrlMiner CLI 2.3.1
+# PrlMiner CLI 2.3.2
 
 [Windows · English](README.en.md) · [Русский](README.ru.md) · [简体中文](README.zh-CN.md) · [Linux](LINUX.md) · [HiveOS](HIVEOS.md)
 
@@ -18,6 +18,9 @@ Extract the entire archive and run the commands from that directory. Replace the
 
 ```bash
 ./PrlMiner --check
+./PrlMiner --xbar-status
+./PrlMiner YOUR_PRL_ADDRESS --devices 2,0,1 --xbar-ratio 0.6,off,0.4
+./PrlMiner YOUR_PRL_ADDRESS --devices 0,1 --xbar-ratio 0.6,off --xbar-offset off,-300 --sys-offset off,-450
 ./PrlMiner YOUR_PRL_ADDRESS --worker rig01
 ./PrlMiner --lang ru --help
 ```
@@ -30,6 +33,9 @@ Extract the entire archive and run the commands from that directory. Replace the
 .\PrlMiner.exe --verify-package
 .\PrlMiner.exe --check
 .\PrlMiner.exe --list-devices
+.\PrlMiner.exe --xbar-status
+.\PrlMiner.exe YOUR_PRL_ADDRESS --devices 2,0,1 --xbar-ratio 0.6,off,0.4
+.\PrlMiner.exe YOUR_PRL_ADDRESS --devices 0,1 --xbar-ratio 0.6,off --xbar-offset off,-300 --sys-offset off,-450
 .\PrlMiner.exe YOUR_PRL_ADDRESS --worker rig01
 .\PrlMiner.exe --pool stratum+ssl://pool.example:1234 --wallet YOUR_PRL_ADDRESS --worker rig01 --devices 0,2
 .\PrlMiner.exe --pool f2pool --account YOUR_ACCOUNT --worker rig02
@@ -41,6 +47,9 @@ Extract the entire archive and run the commands from that directory. Replace the
 | Option · Параметр · 参数 | English | Русский | 简体中文 |
 |---|---|---|---|
 | `--lang ru`, `--lang zh`, `--lang auto` | Russian, Chinese or system default | Русский, китайский или язык системы | 俄语、中文或跟随系统 |
+| `--xbar-status` | Read ratio or offsets and clocks | Просмотр частот, коэффициента или смещений | 只读查询联动比例或偏移与频率 |
+| `--xbar-ratio` | Off by default. One value for all selected RTX 50 GPUs or a list in device order. Use `off` to skip a card. | По умолчанию выключено. Одно значение для всех выбранных RTX 50 или список в порядке выбора. Для пропуска укажите `off`. | 默认关闭。单值作用于所选 RTX 50，列表按选卡顺序填写，用 `off` 跳过。 |
+| `--xbar-offset`, `--sys-offset` | Cards without native ratios. Each offset accepts −1000 to 0 MHz or `off`. | Без штатного коэффициента. Для каждого смещения от −1000 до 0 МГц или `off`. | 无原生比例时分别设置 −1000 至 0 MHz，填 `off` 保持原样。 |
 | `--tui` | Live dashboard. Tab switches views, PgUp/PgDn turn pages, Q stops mining. | Панель мониторинга. Tab меняет вид, PgUp/PgDn листают страницы, Q останавливает майнинг. | 实时面板。Tab 切换视图，PgUp/PgDn 翻页，Q 停止挖矿。 |
 | `--no-tui` | Scrolling logs for scripts | Построчный журнал для скриптов | 脚本使用滚动日志 |
 | `--help`, `--version` | Show help or version and exit | Показать справку или версию и выйти | 显示帮助或版本后退出 |

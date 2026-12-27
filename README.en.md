@@ -1,4 +1,4 @@
-# PrlMiner 2.3.1 · Windows x64
+# PrlMiner 2.3.2 · Windows x64
 
 [Linux CLI](LINUX.md) · [HiveOS](HIVEOS.md)
 
@@ -11,6 +11,8 @@ NVIDIA GeForce RTX 50 · Intel Arc A770 / A750
 Windows tuning profiles set memory to 7001 MHz on the RTX 5060 Ti and below, and 810 MHz on the RTX 5070 and above. If Windows asks to raise mining priority, you can decline and still mine.
 
 ## Getting started
+
+In GPU tuning, select an RTX 50 and turn on its switch. Cards with native ratio control accept a GPC → XBAR ratio of 0.05–1.00. Other compatible cards show separate XBAR and SYS sliders from −1000 to 0 MHz. Click Apply and approve the Windows prompt. Each switch starts off. Minimizing keeps the setting active. Turning the switch off or exiting attempts to restore the previous values.
 
 Open the desktop app, select your GPUs and enter your public PRL payout address or create a local wallet. Back up your wallet before mining or upgrading. The interface supports Chinese and Russian.
 
