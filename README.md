@@ -30,7 +30,7 @@ Kryptex is the default pool. For F2Pool, replace the wallet address with `--pool
 | GPU series | Hashrate (TH/s) | Power (W) | Efficiency (TH/J) | % of theoretical peak | Tuning |
 |---|---:|---:|---:|---:|---|
 | RTX 5090 | 279.74 | 279.49 | 1.0009 | 99.19% | Core +350 MHz, measured at 1620 MHz, memory at 810 MHz |
-| RTX 5060 Ti | 98.107 | 122.17 | 0.8030 | 98.86% | Core +400 MHz, measured at 2692 MHz, memory at 7001 MHz |
+| RTX 5060 Ti | 98.19 | 118.5 | 0.8286 | 98.94% | Core +400 MHz, measured at 2692 MHz, memory at 7001 MHz |
 | Arc A770 | 34.10 | 210 | 0.1624 | 54.77% | Intel overclocking slider at 40%, measured core clock 1900 MHz |
 
 ### Download and start
@@ -82,7 +82,7 @@ The live dashboard opens automatically in supported terminals. Press **Tab** to 
 | Серия | Хешрейт (TH/s) | Мощность (Вт) | Энергоэффективность (TH/J) | Доля от теоретического пика | Настройки |
 |---|---:|---:|---:|---:|---|
 | RTX 5090 | 279,74 | 279,49 | 1,0009 | 99,19% | Смещение частоты ядра +350 МГц, фактическая частота ядра 1620 МГц, память 810 МГц |
-| RTX 5060 Ti | 98,107 | 122,17 | 0,8030 | 98,86% | Смещение частоты ядра +400 МГц, фактическая частота ядра 2692 МГц, память 7001 МГц |
+| RTX 5060 Ti | 98,19 | 118,5 | 0,8286 | 98,94% | Смещение частоты ядра +400 МГц, фактическая частота ядра 2692 МГц, память 7001 МГц |
 | Arc A770 | 34,10 | 210 | 0,1624 | 54,77% | Ползунок разгона в утилите Intel — 40%, фактическая частота ядра 1900 МГц |
 
 ### Загрузка и запуск
@@ -134,7 +134,7 @@ The live dashboard opens automatically in supported terminals. Press **Tab** to 
 | 显卡系列 | 算力 (TH/s) | 功耗 (W) | 能效 (TH/J) | 理论峰值达成率 | 调频方式 |
 |---|---:|---:|---:|---:|---|
 | RTX 5090 | 279.74 | 279.49 | 1.0009 | 99.19% | 核心偏移 +350 MHz，实测核心 1620 MHz，显存 810 MHz |
-| RTX 5060 Ti | 98.107 | 122.17 | 0.8030 | 98.86% | 核心偏移 +400 MHz，实测核心 2692 MHz，显存 7001 MHz |
+| RTX 5060 Ti | 98.19 | 118.5 | 0.8286 | 98.94% | 核心偏移 +400 MHz，实测核心 2692 MHz，显存 7001 MHz |
 | Arc A770 | 34.10 | 210 | 0.1624 | 54.77% | Intel 官方超频 40%，实测核心 1900 MHz |
 
 ### 下载与启动
