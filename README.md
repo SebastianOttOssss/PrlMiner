@@ -27,7 +27,7 @@ Kryptex is the default pool. For F2Pool, replace the wallet address with `--pool
 
 | GPU series | Hashrate (TH/s) | Power (W) | Efficiency (TH/J) | % of theoretical peak | Tuning |
 |---|---:|---:|---:|---:|---|
-| RTX 5090 | 278.87 | 278.43 | 1.0013 | 98.89% | Core 1620 MHz, memory 810 MHz, XBAR ratio 0.6 |
+| RTX 5090 | 279.21 | 278.03 | 1.0046 | 98.58% | Core 1627 MHz, memory 810 MHz, XBAR ratio 0.4 |
 | RTX 5060 Ti | 98.19 | 117.5 | 0.8357 | 98.94% | Core +400 MHz (2692 MHz), memory 7001 MHz, XBAR −1000 MHz, SYS −1000 MHz |
 | Arc A770 | 34.10 | 210 | 0.1624 | 54.77% | Intel overclocking slider at 40%, measured core clock 1900 MHz |
 
@@ -77,7 +77,7 @@ The live dashboard opens automatically in supported terminals. Press **Tab** to 
 
 | Серия | Хешрейт (TH/s) | Мощность (Вт) | Энергоэффективность (TH/J) | Доля от теоретического пика | Настройки |
 |---|---:|---:|---:|---:|---|
-| RTX 5090 | 278,87 | 278,43 | 1,0013 | 98,89% | Ядро 1620 МГц, память 810 МГц, коэффициент XBAR 0,6 |
+| RTX 5090 | 279,21 | 278,03 | 1,0046 | 98,58% | Ядро 1627 МГц, память 810 МГц, коэффициент XBAR 0,4 |
 | RTX 5060 Ti | 98,19 | 117,5 | 0,8357 | 98,94% | Ядро +400 МГц (2692 МГц), память 7001 МГц, XBAR −1000 МГц, SYS −1000 МГц |
 | Arc A770 | 34,10 | 210 | 0,1624 | 54,77% | Ползунок разгона в утилите Intel — 40%, фактическая частота ядра 1900 МГц |
 
@@ -127,7 +127,7 @@ The live dashboard opens automatically in supported terminals. Press **Tab** to 
 
 | 显卡系列 | 算力 (TH/s) | 功耗 (W) | 能效 (TH/J) | 理论峰值达成率 | 调频方式 |
 |---|---:|---:|---:|---:|---|
-| RTX 5090 | 278.87 | 278.43 | 1.0013 | 98.89% | 核心 1620 MHz，显存 810 MHz，XBAR 比例 0.6 |
+| RTX 5090 | 279.21 | 278.03 | 1.0046 | 98.58% | 核心 1627 MHz，显存 810 MHz，XBAR 比例 0.4 |
 | RTX 5060 Ti | 98.19 | 117.5 | 0.8357 | 98.94% | 核心偏移 +400 MHz（2692 MHz），显存 7001 MHz，XBAR −1000 MHz，SYS −1000 MHz |
 | Arc A770 | 34.10 | 210 | 0.1624 | 54.77% | Intel 官方超频 40%，实测核心 1900 MHz |
 
