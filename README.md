@@ -15,6 +15,8 @@
 - **NVIDIA GeForce RTX 50 Series** — RTX 5090, RTX 5080, RTX 5070 Ti, RTX 5070, RTX 5060 Ti, RTX 5060, RTX 5050
 - **Intel Arc** — A770, A750
 
+**On RTX 5060 Ti and lower models in the RTX 50 series, set the memory clock to 7001 MHz to prevent a drop in hashrate.**
+
 You can mix NVIDIA and Intel cards in one rig, assign a worker to each GPU in the desktop app and monitor individual GPUs and rig totals in the terminal.
 
 ### Fees and pools
@@ -65,6 +67,8 @@ The live dashboard opens automatically in supported terminals. Press **Tab** to 
 - **NVIDIA GeForce RTX 50** — RTX 5090, RTX 5080, RTX 5070 Ti, RTX 5070, RTX 5060 Ti, RTX 5060, RTX 5050
 - **Intel Arc** — A770, A750
 
+**Для RTX 5060 Ti и младших моделей серии RTX 50 установите частоту видеопамяти на 7001 МГц, чтобы избежать снижения хешрейта.**
+
 В одном риге можно использовать NVIDIA и Intel. В графической версии каждой видеокарте можно назначить отдельного воркера. В консоли доступны показатели всего рига и каждой видеокарты.
 
 ### Комиссия и пулы
@@ -114,6 +118,8 @@ The live dashboard opens automatically in supported terminals. Press **Tab** to 
 
 - **NVIDIA GeForce RTX 50 系列** — RTX 5090、RTX 5080、RTX 5070 Ti、RTX 5070、RTX 5060 Ti、RTX 5060、RTX 5050
 - **Intel Arc** — A770、A750
+
+**RTX 50 系列中，RTX 5060 Ti 及以下型号需将显存频率设为 7001 MHz，以防算力下降。**
 
 支持 NVIDIA 和 Intel 显卡混插。图形版可以为每张显卡单独设置设备名（worker），命令行版可以在同一个终端查看整机和单卡数据。
 
