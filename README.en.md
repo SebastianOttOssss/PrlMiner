@@ -1,4 +1,4 @@
-# PrlMiner 2.3.2 · Windows x64
+# PrlMiner 2.3.3 · Windows x64
 
 [Linux CLI](LINUX.md) · [HiveOS](HIVEOS.md)
 
@@ -8,7 +8,7 @@ NVIDIA GeForce RTX 50 · Intel Arc A770 / A750
 
 **Developer fee — 2% of completed work.** Pool fees are separate.
 
-Windows tuning profiles set memory to 7001 MHz on the RTX 5060 Ti and below, and 810 MHz on the RTX 5070 and above. If Windows asks to raise mining priority, you can decline and still mine.
+Windows tuning profiles target 810 MHz memory on all GeForce RTX 50 series cards. If Windows asks to raise mining priority, you can decline and still mine.
 
 ## Getting started
 

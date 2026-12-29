@@ -1,4 +1,4 @@
-# PrlMiner 2.3.2 · Windows x64
+# PrlMiner 2.3.3 · Windows x64
 
 [Linux 命令行版](LINUX.md#中文) · [HiveOS](HIVEOS.md#中文)
 
@@ -8,7 +8,7 @@ NVIDIA GeForce RTX 50 · Intel Arc A770 / A750
 
 **开发费为已完成工作量的 2%**。矿池费用另计。
 
-应用调频方案时，RTX 5060 Ti 及以下型号的显存频率设为 7001 MHz，RTX 5070 及以上设为 810 MHz。开挖时若 Windows 提示授权提高挖矿优先级，取消后仍可挖矿。
+在 Windows 中应用调频方案时，RTX 50 全系的显存目标统一为 810 MHz。开挖时若 Windows 提示授权提高挖矿优先级，取消后仍可挖矿。
 
 ## 快速开始
 
