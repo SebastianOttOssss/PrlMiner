@@ -1,22 +1,22 @@
-# PrlMiner 2.3.2 · HiveOS
+# PrlMiner 2.3.3 · HiveOS
 
 **Installation URL · Ссылка для установки · 安装地址**
 
 ```text
-https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.3.2/prlminer-2.3.2.tar.gz
+https://github.com/SebastianOttOssss/PrlMiner/releases/download/v2.3.3/prlminer-2.3.3.tar.gz
 ```
 
 ## English
 
-Select **Custom miner** in the Flight Sheet. Use a direct download URL ending in `/prlminer-2.3.2.tar.gz`. Keep the archive name unchanged. Choose **Configure in miner** for the pool and enter one pool URL. Apply the Flight Sheet and check the hashrate and accepted shares for each rig. The developer fee is **2% of completed work**. Pool fees are separate.
+Select **Custom miner** in the Flight Sheet. Use a direct download URL ending in `/prlminer-2.3.3.tar.gz`. Keep the archive name unchanged. Choose **Configure in miner** for the pool and enter one pool URL. Apply the Flight Sheet and check the hashrate and accepted shares for each rig. The developer fee is **2% of completed work**. Pool fees are separate.
 
 ## Русский
 
-В полётном листе выберите **Custom miner**. Укажите прямую ссылку на архив с окончанием `/prlminer-2.3.2.tar.gz`. Сохраните имя архива. Для пула выберите **Configure in miner** и укажите один адрес пула. Примените полётный лист и проверьте хешрейт и количество принятых шар на каждом риге. Комиссия разработчика составляет **2% от объёма выполненной работы**. Комиссия пула взимается отдельно.
+В полётном листе выберите **Custom miner**. Укажите прямую ссылку на архив с окончанием `/prlminer-2.3.3.tar.gz`. Сохраните имя архива. Для пула выберите **Configure in miner** и укажите один адрес пула. Примените полётный лист и проверьте хешрейт и количество принятых шар на каждом риге. Комиссия разработчика составляет **2% от объёма выполненной работы**. Комиссия пула взимается отдельно.
 
 ## 中文
 
-在飞行表中选择 **Custom miner**，使用以 `/prlminer-2.3.2.tar.gz` 结尾的直链，保留压缩包原名。矿池选择 **Configure in miner**，填写一个矿池地址。应用飞行表后，核对各台矿机的算力和接受份额。开发费为**已完成工作量的 2%**，矿池费用另计。
+在飞行表中选择 **Custom miner**，使用以 `/prlminer-2.3.3.tar.gz` 结尾的直链，保留压缩包原名。矿池选择 **Configure in miner**，填写一个矿池地址。应用飞行表后，核对各台矿机的算力和接受份额。开发费为**已完成工作量的 2%**，矿池费用另计。
 
 | Field · Поле · 字段 | Example · Пример · 示例 |
 |---|---|

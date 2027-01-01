@@ -1,4 +1,6 @@
-# PrlMiner 2.3.2 · Windows x64
+# PrlMiner 2.3.3 · Windows x64
+
+Добавлена поддержка GZIP v2. Добавлена возможность задавать сложность шар.
 
 [Консольная версия для Linux](LINUX.md#русский) · [HiveOS](HIVEOS.md#русский)
 

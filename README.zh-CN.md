@@ -1,4 +1,6 @@
-# PrlMiner 2.3.2 · Windows x64
+# PrlMiner 2.3.3 · Windows x64
+
+增加了 GZIP v2 功能。 增加了自定义份额难度功能。
 
 [Linux 命令行版](LINUX.md#中文) · [HiveOS](HIVEOS.md#中文)
 

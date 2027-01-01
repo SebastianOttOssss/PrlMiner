@@ -1,4 +1,6 @@
-# PrlMiner 2.3.2 · Windows x64
+# PrlMiner 2.3.3 · Windows x64
+
+Added GZIP v2 support. Added custom share difficulty.
 
 [Linux CLI](LINUX.md) · [HiveOS](HIVEOS.md)
 
